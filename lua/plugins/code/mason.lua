@@ -33,7 +33,7 @@ return {
       'biome',
     }
 
-    local exclude_from_auto_enable = {}
+    local exclude_from_auto_enable = { 'ts_ls' }
 
     -- tsgo (microsoft/typescript-go) isn't in mason's registry yet, install
     -- separately: npm install -g @typescript/native-preview
